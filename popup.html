@@ -1,0 +1,27 @@
+<!-- popup.html -->
+<!-- Simple action popup to manage the OpenAI API key and quick instructions. -->
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>AI Code Explainer Settings</title>
+    <link rel="stylesheet" href="popup.css">
+  </head>
+  <body>
+    <div class="popup-root">
+      <h2>AI Code Explainer</h2>
+      <p>Paste your API key to enable explanations.</p>
+      <p class="small">Accepts OpenAI keys (<code>sk-...</code>) or Google AI Studio keys (<code>AIza...</code>).</p>
+      <input id="api-key" type="password" placeholder="sk-... or AIza...">
+      <div class="actions">
+        <button id="save">Save</button>
+        <button id="clear">Clear</button>
+      </div>
+      <hr>
+      <p class="help">Usage: select code on any page, right-click → <strong>✨ Explain this code</strong>.</p>
+      <p class="small">We never transmit your key to any server other than the selected AI provider.</p>
+    </div>
+    <script src="popup.js"></script>
+  </body>
+</html>
